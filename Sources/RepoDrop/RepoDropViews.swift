@@ -181,8 +181,8 @@ struct RepoDropWidget: View {
                     message(
                         droplet.isDropTargeted
                             ? String(dropletLocalized: "Let go to add it")
-                            : String(dropletLocalized: "Drop a folder here"),
-                        droplet.notice ?? String(dropletLocalized: "Or press the icon to choose one. You pick the repository before anything is pushed.")
+                            : String(dropletLocalized: "Choose a folder"),
+                        droplet.notice ?? String(dropletLocalized: "Press the icon to pick one. You choose the repository before anything is pushed.")
                     )
                     .transition(DroppyTransition.element)
                 } else {
@@ -386,7 +386,7 @@ struct RepoDropWidget: View {
         case .failed: return String(dropletLocalized: "Not pushed")
         case .idle:
             if droplet.account == nil { return String(dropletLocalized: "Link GitHub") }
-            return droplet.folder?.lastPathComponent ?? String(dropletLocalized: "Drop a folder")
+            return droplet.folder?.lastPathComponent ?? String(dropletLocalized: "Choose a folder")
         }
     }
 
@@ -397,7 +397,7 @@ struct RepoDropWidget: View {
         case .failed(let reason): return reason
         case .idle:
             if droplet.account == nil { return String(dropletLocalized: "Press the icon") }
-            return droplet.folder == nil ? String(dropletLocalized: "Or press the icon") : droplet.targetTitle
+            return droplet.folder == nil ? String(dropletLocalized: "Press the icon") : droplet.targetTitle
         }
     }
 }

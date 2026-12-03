@@ -1,6 +1,6 @@
 # Repo Drop
 
-Push a folder to GitHub from the notch: drop it on the widget, pick a repository, press Push.
+Push a folder to GitHub from the notch: choose it on the widget, pick a repository, press Push.
 
 Repo Drop is a droplet for [Droppy](https://getdroppy.app). It is not made by or affiliated with GitHub.
 
@@ -10,7 +10,7 @@ Repo Drop is a droplet for [Droppy](https://getdroppy.app). It is not made by or
 
 ## What it does
 
-- **Drop a folder** on the widget, or press the icon to choose one.
+- **Choose a folder** by pressing the widget's icon.
 - **Pick where it goes**: one of your repositories, or a new one named after the folder, private or public.
 - **Add files** puts the folder's files into the repository and removes nothing.
 - **Replace all** makes the repository's files exactly the folder's.
@@ -38,6 +38,7 @@ Opening `droppy://droplet/repo-drop/folder?path=/full/path/to/folder` puts that 
 
 ## Good to know
 
+- While a file is dragged to the notch, Droppy shows its own actions (Keep, Transform and so on), so a folder is chosen with the widget's icon rather than dropped on it.
 - An empty folder is never pushed, so Replace all cannot empty a repository by accident.
 - A folder that contains another Git repository is refused with its name, because Git would record a link to it instead of its files.
 - Files over GitHub's 100 MB limit are refused by GitHub; nothing is pushed then.

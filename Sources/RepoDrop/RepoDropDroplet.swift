@@ -2,7 +2,7 @@
 //  RepoDropDroplet.swift
 //  RepoDrop
 //
-//  Drop a folder, pick a repository on GitHub, push.
+//  Choose a folder, pick a repository on GitHub, push.
 //
 
 import AppKit
@@ -296,7 +296,7 @@ public final class RepoDropDroplet: NSObject, ObservableObject, Droplet {
         if case .pushing = phase { return }
         var isDirectory: ObjCBool = false
         guard FileManager.default.fileExists(atPath: url.path, isDirectory: &isDirectory), isDirectory.boolValue else {
-            show(notice: String(dropletLocalized: "That is a file. Drop a folder."))
+            show(notice: String(dropletLocalized: "That is a file. Choose a folder."))
             return
         }
         folder = url.standardizedFileURL

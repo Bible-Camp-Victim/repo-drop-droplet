@@ -2,8 +2,8 @@
   "id": "repo-drop",
   "name": "Repo Drop",
   "version": "1.0.0",
-  "summary": "Drop a folder, pick a repository, push it to GitHub",
-  "description": "Repo Drop pushes a folder to GitHub from the notch. Drop a folder on the widget or choose one, pick one of your repositories or a new one named after the folder, and press Push.\n\nAdd files puts the folder's files into the repository and removes nothing. Replace all makes the repository's files exactly the folder's. Either way it is one ordinary commit on top of what is there, never a forced push, so the repository's history keeps every earlier version.\n\nThe folder's .gitignore is followed, and nothing is written into the folder. While a push runs, the notch shows a running icon and how far the upload is.\n\nLink your GitHub account with the sign-in the GitHub CLI already has, or with a personal access token, which is kept in your Keychain. Repo Drop needs Git on the Mac, which Apple's command line tools install. It is not made by or affiliated with GitHub.",
+  "summary": "Push a folder to GitHub from the notch",
+  "description": "Repo Drop pushes a folder to GitHub from the notch. Choose a folder on the widget, pick one of your repositories or a new one named after the folder, and press Push.\n\nAdd files puts the folder's files into the repository and removes nothing. Replace all makes the repository's files exactly the folder's. Either way it is one ordinary commit on top of what is there, never a forced push, so the repository's history keeps every earlier version.\n\nThe folder's .gitignore is followed, and nothing is written into the folder. While a push runs, the notch shows a running icon and how far the upload is.\n\nLink your GitHub account with the sign-in the GitHub CLI already has, or with a personal access token, which is kept in your Keychain. Repo Drop needs Git on the Mac, which Apple's command line tools install. It is not made by or affiliated with GitHub.",
   "category": "Productivity",
   "kit": {
     "abi": 1,

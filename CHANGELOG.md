@@ -2,7 +2,7 @@
 
 ## [1.0.0] - 2026-12-03
 
-- Added a shelf widget that takes a folder by drop or from a file panel and pushes it to a GitHub repository as one commit.
+- Added a shelf widget that takes a folder from a file panel and pushes it to a GitHub repository as one commit.
 - Added a choice of repository: any the account can push to, or a new private or public one named after the folder.
 - Added two ways to push: Add files, which removes nothing, and Replace all, which makes the repository match the folder.
 - Added a row in the notch with a running icon and the upload's progress.
