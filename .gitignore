@@ -1,0 +1,14 @@
+.build/
+.swiftpm/
+.DS_Store
+shots/
+/*.icon
+/.droppykit/*.icon
+
+# Local only: absolute paths, wallpaper, build output
+.droppykit/
+AGENTS.md
+CLAUDE.md
+.mcp.json
+.cursor/
+Package.resolved

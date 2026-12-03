@@ -1,0 +1,44 @@
+{
+  "id": "repo-drop",
+  "name": "Repo Drop",
+  "version": "1.0.0",
+  "summary": "Drop a folder, pick a repository, push it to GitHub",
+  "description": "Repo Drop pushes a folder to GitHub from the notch. Drop a folder on the widget or choose one, pick one of your repositories or a new one named after the folder, and press Push.\n\nAdd files puts the folder's files into the repository and removes nothing. Replace all makes the repository's files exactly the folder's. Either way it is one ordinary commit on top of what is there, never a forced push, so the repository's history keeps every earlier version.\n\nThe folder's .gitignore is followed, and nothing is written into the folder. While a push runs, the notch shows a running icon and how far the upload is.\n\nLink your GitHub account with the sign-in the GitHub CLI already has, or with a personal access token, which is kept in your Keychain. Repo Drop needs Git on the Mac, which Apple's command line tools install. It is not made by or affiliated with GitHub.",
+  "category": "Productivity",
+  "kit": {
+    "abi": 1,
+    "minAPI": "1.23.0"
+  },
+  "minAppVersion": "15.3.0",
+  "capabilities": [
+    "network-client",
+    "shelf-write",
+    "sound-playback"
+  ],
+  "surfaces": [
+    "shelf-widget",
+    "live-activity",
+    "settings-pane"
+  ],
+  "icon": "RepoDrop.icon",
+  "creator": {
+    "name": "Nicholas Oakley",
+    "kind": "community",
+    "url": "https://github.com/Bible-Camp-Victim/repo-drop-droplet",
+    "avatar": "Creator.png",
+    "gitlab": "your-gitlab-username"
+  },
+  "source": {
+    "repository": "https://gitlab.com/droppyformac1/droplets/-/tree/main/droplets/repo-drop",
+    "license": "MIT"
+  },
+  "screenshots": [],
+  "keywords": [
+    "github",
+    "git",
+    "repository",
+    "push",
+    "upload",
+    "folder"
+  ]
+}
